@@ -1,0 +1,61 @@
+# Sensitive configuration and credentials
+local.settings.json
+google-services.json
+infantguardian-d495b-firebase-adminsdk-*.json
+*firebase-adminsdk-*.json
+serviceAccountKey.json
+credentials.json
+secrets.json
+
+# Keys and certificates
+*.pem
+*.p12
+*.key
+*.crt
+
+# Environment files
+.env
+.env.*
+
+# Model artifacts
+*.pth
+*.pt
+*.ckpt
+*.model
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+venv/
+env/
+pip-wheel-metadata/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor and IDE
+.vscode/
+
+# Node
+node_modules/
+
+# Static build outputs
+static/build/
+__pycache__/
+.venv/
+.python_packages/
+.funcignore
+*.pyc
+.env
+local.settings.json
+.vscode/
+
+# Firebase / Google service account keys (never commit)
+*-firebase-adminsdk-*.json
+firebase-adminsdk-*.json

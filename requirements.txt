@@ -1,0 +1,12 @@
+--find-links https://download.pytorch.org/whl/cpu/torch_stable.html
+# Use CPU-only PyTorch wheels to avoid building from source during Azure deployment
+torch==2.2.0+cpu
+torchaudio==2.2.0+cpu
+timm
+numpy==1.26.4
+soundfile
+librosa
+azure-functions
+azure-cosmos==4.3.0
+google-auth
+requests
